@@ -1,6 +1,6 @@
 cask "usageboard" do
-  version "1.0.13"
-  sha256 "f9260e8fd5177c5d9e38f0a6327feabad4765b4c911a309b61c83c6f38b2c3d9"
+  version "1.0.14"
+  sha256 "639e6e394f440d6fda24c85d785faf6e986b458b83ea1c2c61b0c86dbae5bcdc"
 
   url "https://usageboard.may.ltd/UsageBoard-#{version}.zip"
   name "UsageBoard"
